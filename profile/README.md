@@ -78,7 +78,7 @@ Explore working interfaces, read the source, or build on the parts you need. The
 
 ## Meet the builder
 
-**[Luca Celebrano (@Lukecele)](https://github.com/Lukecele)** is a medical student and software builder based in Naples, Italy: an MD candidate at **Università degli Studi di Napoli Federico II**, working on an experimental bioinformatics thesis at **TIGEM**.
+**[Luca Celebrano (@Lukecele)](https://github.com/Lukecele)** is an independent researcher, MD candidate, and software builder based in Naples, Italy.
 
 Arbitrage Inception is his independent open-source organization. His work connects bioinformatics, clinical technology, and developer tools — with more experiments on his personal GitHub:
 
@@ -98,7 +98,7 @@ Luca also contributes upstream. Selected **merged pull requests authored by @Luk
 - **nf-core/modules** — GATK4 PostprocessGermlineCNVCalls output extension fix ([#13080](https://github.com/nf-core/modules/pull/13080)) and ABRA2 BAI snapshot fix ([#13039](https://github.com/nf-core/modules/pull/13039)).
 - **Angular** — DevTools signal watch controls gated on host support: [#70986](https://github.com/angular/angular/pull/70986).
 - **viem** — Plasma token addresses and Kortana chain support: [#5108](https://github.com/wevm/viem/pull/5108), [#5136](https://github.com/wevm/viem/pull/5136).
-- **DefiLlama** — Arbitrage Inc fee adapters, BSC tax accounting & metrics: [#9838](https://github.com/DefiLlama/dimension-adapters/pull/9838), [#9453](https://github.com/DefiLlama/dimension-adapters/pull/9453), [#6279](https://github.com/DefiLlama/dimension-adapters/pull/6279), [#6275](https://github.com/DefiLlama/dimension-adapters/pull/6275).
+- **DefiLlama** — Morpho V1/V2 curators, Arbitrage Inc fee/volume/RevShare adapters, BSC tax accounting & Chainlist RPC guards: [#11038](https://github.com/DefiLlama/dimension-adapters/pull/11038), [#10834](https://github.com/DefiLlama/dimension-adapters/pull/10834), [#10332](https://github.com/DefiLlama/dimension-adapters/pull/10332), [#10305](https://github.com/DefiLlama/dimension-adapters/pull/10305), [#9838](https://github.com/DefiLlama/dimension-adapters/pull/9838), [#9453](https://github.com/DefiLlama/dimension-adapters/pull/9453), [#6279](https://github.com/DefiLlama/dimension-adapters/pull/6279), [#6275](https://github.com/DefiLlama/dimension-adapters/pull/6275), [chainlist#3182](https://github.com/DefiLlama/chainlist/pull/3182), [chainlist#3159](https://github.com/DefiLlama/chainlist/pull/3159).
 - **Ethereum Lists** — Sonic RPC endpoint additions: [#8730](https://github.com/ethereum-lists/chains/pull/8730).
 
 **Discoverability:** All-in-Dex and Inception Flap Scanner are included in Awesome-Web3 through merged submissions [#796](https://github.com/ahmet/awesome-web3/pull/796) and [#795](https://github.com/ahmet/awesome-web3/pull/795).
