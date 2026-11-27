@@ -78,7 +78,7 @@ Explore working interfaces, read the source, or build on the parts you need. The
 
 ## Meet the builder
 
-**[Luca Celebrano (@Lukecele)](https://github.com/Lukecele)** is an independent researcher, MD candidate, and software builder based in Naples, Italy.
+**[Luca Celebrano (@Lukecele)](https://github.com/Lukecele)** is a Web3 & DeFi protocol engineer (since 2021), independent computational researcher, and MD candidate based in Naples, Italy.
 
 Arbitrage Inception is his independent open-source organization. His work connects bioinformatics, clinical technology, and developer tools — with more experiments on his personal GitHub:
 
