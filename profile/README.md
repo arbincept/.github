@@ -78,7 +78,7 @@ Explore working interfaces, read the source, or build on the parts you need. The
 
 ## Meet the builder
 
-**[Luca Celebrano (@Lukecele)](https://github.com/Lukecele)** is a Web3 & DeFi protocol developer (since 2021), independent computational researcher, and MD candidate based in Naples, Italy.
+**[Luca Celebrano (@Lukecele)](https://github.com/Lukecele)** is a Web3 & DeFi protocol developer (active in DeFi since 2021; shipping open-source code on GitHub in 2026), independent computational researcher, and MD candidate based in Naples, Italy.
 
 Arbitrage Inception is his independent open-source organization. His work connects bioinformatics, clinical technology, and developer tools — with more experiments on his personal GitHub:
 
@@ -112,7 +112,7 @@ If something here is useful to you:
 - **Share what you built**, report a reproducible issue, or contribute an improvement. Start with the project's README and the [contribution guide](https://github.com/arbincept/.github/blob/main/CONTRIBUTING.md).
 - **Support ongoing work** through [GitHub Sponsors](https://github.com/sponsors/Lukecele).
 
-For collaboration: **[luca.celebrano1@gmail.com](mailto:luca.celebrano1@gmail.com)** · [Telegram community](https://t.me/ArbitrageInception) · [Updates on X](https://x.com/Arbitrageincept)
+For collaboration: **[luca.celebrano1@gmail.com](mailto:luca.celebrano1@gmail.com)** · **[Telegram (@lukeceleb)](https://t.me/lukeceleb)** · **Discord: `@albus2143`** · [Telegram community](https://t.me/ArbitrageInception) · [Updates on X](https://x.com/Arbitrageincept)
 
 ---
 
